@@ -1,0 +1,8 @@
+Tools and Technologies
+
+> Groq for AI Inference
+> OpenAI Whisper (Best open source model for transcription)
+> Llama 3 Vision (Open source by Meta)
+> gTTS & Elevenabs (Speech to Text)
+> Gradio for UI
+> Python and VS Code
